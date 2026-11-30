@@ -3,7 +3,7 @@ import streamlit.components.v1 as components
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-st.set_page_config(page_title="For Mokshii ♡", page_icon="💗", layout="centered")
+st.set_page_config(page_title="For Mokshii ♡", page_icon="💖", layout="centered")
 
 IST = ZoneInfo("Asia/Kolkata")
 UNLOCK_TIME = datetime(2026, 12, 8, 0, 0, 0, tzinfo=IST)
