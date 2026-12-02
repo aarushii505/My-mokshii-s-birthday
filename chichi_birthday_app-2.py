@@ -311,7 +311,7 @@ elif s == 8:
 elif s == 9:
     st.balloons()
     st.markdown("<h1 style='text-align:center;'>HAPPY BIRTHDAY, CHICHI!! 💗</h1>", unsafe_allow_html=True)
-    st.markdown("<h2 style='text-align:center;'>You're my unofficial wife gurlll. 💗</h2>", unsafe_allow_html=True)
+    st.markdown("<h2 style='text-align:center;'> My bachaw's 14 noww jdjdygehudh😭😭. 💗</h2>", unsafe_allow_html=True)
     st.write("""
     Eight years, and now almost 9, of memories, laughter, random conversations
     and moments I'll always be grateful for.
